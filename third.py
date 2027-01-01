@@ -1,5 +1,7 @@
 # My third Python Program.
-# test 
+# test raksha
+#
+# do right at the first time
 num = int(input("Enter a number: "))
 
 temp = num
